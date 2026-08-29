@@ -1,0 +1,176 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                              ADHIK DEV
+                    Freelancer & Web Developer | AI-Powered Solutions
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CONTACT INFORMATION
+─────────────────────────────────────────────────────────────────────────────────
+📧 Email:           adhikdev.io@gmail.com
+📱 Phone:           +91 8138816146
+📍 Location:        Ernakulam, Kerala, India
+🔗 GitHub:          github.com/adhikdev-io
+💼 LinkedIn:        linkedin.com/in/adhik-dev-i-r-4b93ab432/
+📸 Instagram:       instagram.com/aa_dhik.hhh_/
+
+
+PROFESSIONAL SUMMARY
+─────────────────────────────────────────────────────────────────────────────────
+Self-taught freelancer specializing in web development, graphic design, and AI-powered 
+solutions. Balancing studies with freelancing, I help small businesses establish their 
+online presence and solve tech problems with practical, creative solutions. Experienced 
+in building responsive websites, e-commerce platforms, booking systems, and providing 
+comprehensive digital services.
+
+
+TECHNICAL SKILLS
+─────────────────────────────────────────────────────────────────────────────────
+
+Programming Languages
+  • JavaScript  • Python  • HTML5
+
+Frontend Development
+  • React.js  • Next.js  • Tailwind CSS  • HTML/CSS  • JSON
+
+Backend Development
+  • Node.js  • Express.js  • MongoDB
+
+Tools & Technologies
+  • Git & GitHub  • Figma  • AI Tools (ChatGPT, Gemini)
+  • Email Marketing Tools  • Video Editing Software  • Graphic Design Tools
+
+
+PROFESSIONAL EXPERIENCE
+─────────────────────────────────────────────────────────────────────────────────
+
+Freelance Web Developer
+Self-Employed | 2024 - Present
+
+  ✓ Build responsive, fully-functional websites for small businesses and e-commerce platforms
+  ✓ Develop online ordering systems with real-time tracking and payment integration
+  ✓ Create slot booking and appointment management systems
+  ✓ Design and develop business information portals with SEO optimization
+  ✓ Implement mobile-first designs optimized for all devices
+
+
+Freelance Designer & Content Creator
+Self-Employed | 2024 - Present
+
+  ✓ Create professional email marketing templates and automation workflows
+  ✓ Provide video editing services for product promotions and social media content
+  ✓ Design graphic assets including logos, banners, and brand identity materials
+  ✓ Develop engaging content for businesses and startups
+  ✓ Manage A/B testing and campaign optimization
+
+
+Student & Tech Enthusiast
+Learning & Building | Ongoing
+
+  ✓ Continuously learning new technologies and web frameworks
+  ✓ Building personal projects to master emerging technologies
+  ✓ Helping others with tech-related guidance and problem-solving
+
+
+FEATURED PROJECTS
+─────────────────────────────────────────────────────────────────────────────────
+
+E-Commerce Platform with Online Ordering System
+  • Built fully responsive e-commerce website with product catalog and filtering
+  • Implemented seamless ordering system with real-time tracking
+  • Integrated payment gateway for secure transactions
+  • Created admin dashboard for inventory and order management
+  Tech Stack: React, Tailwind CSS, Express.js, MongoDB, JavaScript
+
+
+Slot Booking & Appointment Management System
+  • Developed real-time slot availability management with calendar integration
+  • Set up automated email/SMS notifications for bookings
+  • Built customer self-service booking interface
+  • Created admin panel for managing availability and viewing bookings
+  Tech Stack: React, Node.js, MongoDB, Tailwind CSS, Express
+
+
+Business Information & Profile Website
+  • Designed professional landing pages showcasing services and offerings
+  • Implemented complete company information and team profiles
+  • Built contact forms with email notification systems
+  • Optimized for SEO and full responsiveness
+  Tech Stack: React, HTML5, CSS, Tailwind CSS, JavaScript
+
+
+Email Marketing Templates & Automation
+  • Designed responsive HTML email templates for marketing campaigns
+  • Set up email automation workflows for customer engagement
+  • Created personalized email sequences for lead nurturing
+  • Implemented A/B testing for improved open rates
+
+
+Video Editing & Content Creation
+  • Professional video editing for product promotions and testimonials
+  • Social media optimized content creation
+  • Graphic overlays, transitions, and motion graphics
+  • Color grading and audio synchronization
+
+
+Graphic Design & Brand Identity
+  • Custom logo design and brand identity creation
+  • Social media graphics and promotional banners
+  • Print design (flyers, brochures, business cards)
+  • UI/UX design for web and mobile applications
+
+
+EDUCATION
+─────────────────────────────────────────────────────────────────────────────────
+
+Higher Secondary Education
+Kerala Board | Completed
+Currently pursuing further studies while actively freelancing
+
+
+CERTIFICATIONS & LEARNING
+─────────────────────────────────────────────────────────────────────────────────
+  • Self-taught in Web Development and Modern JavaScript frameworks
+  • Experienced with AI tools for productivity and problem-solving
+  • Continuous learning through building real-world projects
+  • Strong foundation in responsive design principles
+
+
+SERVICES OFFERED
+─────────────────────────────────────────────────────────────────────────────────
+
+Web Development
+  • Custom website design and development
+  • E-commerce platforms and online stores
+  • Responsive design for all devices
+  • SEO optimization
+
+Graphic Design
+  • Logo and brand identity design
+  • Social media graphics and promotional materials
+  • Print design services
+  • UI/UX design
+
+Email Marketing
+  • Professional email template design
+  • Marketing automation setup
+  • Campaign optimization
+
+Video Editing & Production
+  • Professional video editing
+  • Social media content creation
+  • Motion graphics and transitions
+
+Freelance Consulting
+  • Tech strategy and guidance
+  • Digital solutions planning
+  • Technology recommendations
+
+
+LANGUAGES
+─────────────────────────────────────────────────────────────────────────────────
+  • English (Fluent)
+  • Malayalam (Native)
+
+
+═══════════════════════════════════════════════════════════════════════════════════
+Last Updated: August 2026 | Available for freelance projects | Quick turnaround time
+═══════════════════════════════════════════════════════════════════════════════════
