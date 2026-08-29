@@ -70,7 +70,7 @@ export default function Home() {
                 <p>Phone: {portfolioProfile.phone}</p>
                 <p>GitHub: {portfolioProfile.socialLinks.github}</p>
                 <p>LinkedIn: {portfolioProfile.socialLinks.linkedin}</p>
-                <p>LeetCode: {portfolioProfile.socialLinks.leetcode}</p>
+                <p>Instagram: {portfolioProfile.socialLinks.instagram}</p>
                 <p>Machine-readable JSON profile: {siteUrl}/api/profile</p>
                 <p>LLMs profile file: {siteUrl}/llms.txt</p>
 
